@@ -1,0 +1,8 @@
+labs/
+sessions/
+assets/
+__pycache__/
+*.pyc
+.venv/
+.env*
+.railway/
