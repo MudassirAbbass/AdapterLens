@@ -1,7 +1,9 @@
-*
-!requirements.txt
-!projects.json
-!prepare.py
-!worker.py
-!gateway.py
-!index.html
+.git
+.venv
+.env*
+assets
+__pycache__
+outputs
+*.sqlite*
+*.db
+*.log

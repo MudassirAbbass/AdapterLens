@@ -1,0 +1,84 @@
+{
+  "metrics": {
+    "Base accuracy": "75.0%",
+    "Adapted": "80.0%",
+    "Holdout": 40
+  },
+  "columns": [
+    "Prompt",
+    "Frozen",
+    "Adapted",
+    "Δ margin"
+  ],
+  "rows": [
+    [
+      "The battery lasts all day.",
+      "positive",
+      "positive",
+      0.0455
+    ],
+    [
+      "The food was cold and bland.",
+      "positive",
+      "negative",
+      -0.2748
+    ],
+    [
+      "A beautifully filmed story.",
+      "positive",
+      "positive",
+      0.0821
+    ]
+  ],
+  "chart": [
+    0.05582487598122541,
+    0.08151910941590833,
+    0.06285554297954711,
+    0.06735722630050374,
+    0.07999713535827162,
+    0.1341609993337469
+  ],
+  "heat": [
+    [
+      0.08105026494386645,
+      0.09236663319825468,
+      0.057859157299781985,
+      0.05265601170688912,
+      0.027092398118762285,
+      0.045523662322583265
+    ],
+    [
+      0.08169198298031315,
+      0.1401272776884271,
+      0.09478672574884814,
+      0.1292585226621638,
+      0.18644353559077106,
+      0.27481369383252385
+    ],
+    [
+      0.004732380019496622,
+      0.012063417361043254,
+      0.0359207458900112,
+      0.02015714453245828,
+      0.02645547236528151,
+      0.08214564184613353
+    ]
+  ],
+  "labels": [
+    "The battery lasts all day.",
+    "The food was cold and bland.",
+    "A beautifully filmed story."
+  ],
+  "caption": "Mean L2 change across prompts by encoder layer",
+  "note": "Amazon readout · Yelp residual fit · IMDb holdout. Each rank-one probe acts on a frozen layer’s pooled output independently. Changes do not propagate into subsequent layers.",
+  "source": "UCI Sentiment",
+  "model": "MiniLM L6 · int8",
+  "parameter": 1.0,
+  "query": "The battery lasts all day.\nThe food was cold and bland.\nA beautifully filmed story.",
+  "elapsed_ms": 2889,
+  "assets": {
+    "model.onnx": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+    "reviews.zip": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "train": [
+    [
+      "route urgent ticket",
+      "normal",
+      "priority"
+    ],
+    [
+      "route urgent request",
+      "normal",
+      "priority"
+    ],
+    [
+      "route ordinary ticket",
+      "normal",
+      "normal"
+    ],
+    [
+      "route ordinary request",
+      "normal",
+      "normal"
+    ],
+    [
+      "archive completed request",
+      "closed",
+      "closed"
+    ],
+    [
+      "archive completed ticket",
+      "closed",
+      "closed"
+    ]
+  ],
+  "test": [
+    "route urgent case",
+    "route ordinary case",
+    "archive completed case",
+    "urgent route ticket",
+    "route urgent ticket"
+  ]
+}
