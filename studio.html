@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AdapterLens</title><link rel="stylesheet" href="/studio.css">
-<script src="/studio.js" defer></script></head>
-<body><main><div class="mast"><b>AdapterLens</b><span>Local workspace</span></div>
-<div class="top"><span id="crumb"></span><select id="history" aria-label="Load previous results"></select></div>
-<h1 id="title"></h1><p id="subtitle"></p>
-<div class="columns"><section>
-<div class="bar"><h2>Inputs</h2><button class="link" id="reset">Reset example</button></div>
-<form id="form"><div id="fields"></div>
-<button id="run" type="submit">Compare responses</button>
-<p class="note">Runs stay on this computer. Use only authorized, de-identified data.</p></form>
-</section><section id="panel"><div class="bar"><h2>Results</h2><span class="tag" id="tag">Ready</span></div><div id="res" aria-live="polite"></div></section></div>
-</main></body></html>
+<title>AdapterLens</title><link rel="stylesheet" href="/studio.css"><script src="/studio.js" defer></script></head>
+<body><main>
+<section id="access" hidden><h2>AdapterLens</h2><form id="unlock"><label for="secret">Workspace key</label><input type="password" required id="secret" autocomplete="current-password"><button class="primary">Sign in</button><p id="autherror" role="alert"></p></form></section>
+<div id="workspace">
+<div class="mast"><div class="brand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h10M4 10h6M4 15h6M18 18l4 4M20 14a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/></svg><b>AdapterLens</b></div>
+<nav id="modes" hidden><button id="reference">Model study</button><button id="personal">Custom workspace</button></nav>
+<div class="menu"><select id="history" aria-label="Open a saved result"></select><button id="logout" class="link" hidden>Sign out</button></div></div>
+<header><div><span id="crumb"></span><h1 id="title">Response lab</h1><p id="subtitle">Measure how a rank-one adapter shifts review predictions.</p></div><svg class="emblem" aria-hidden="true" viewBox="0 0 220 116" stroke="currentColor" stroke-width="1.2" fill="none"><g opacity="0.23"><ellipse cx="82" cy="57" rx="51" ry="42" transform="rotate(0 110 57)"/></g><g opacity="0.30000000000000004"><ellipse cx="89" cy="57" rx="51" ry="42" transform="rotate(8 110 57)"/></g><g opacity="0.37"><ellipse cx="96" cy="57" rx="51" ry="42" transform="rotate(16 110 57)"/></g><g opacity="0.44000000000000006"><ellipse cx="103" cy="57" rx="51" ry="42" transform="rotate(24 110 57)"/></g><g opacity="0.51"><ellipse cx="110" cy="57" rx="51" ry="42" transform="rotate(32 110 57)"/></g><g opacity="0.5800000000000001"><ellipse cx="117" cy="57" rx="51" ry="42" transform="rotate(40 110 57)"/></g><g opacity="0.65"><ellipse cx="124" cy="57" rx="51" ry="42" transform="rotate(48 110 57)"/></g><g opacity="0.7200000000000001"><ellipse cx="131" cy="57" rx="51" ry="42" transform="rotate(56 110 57)"/></g><g opacity="0.79"><ellipse cx="138" cy="57" rx="51" ry="42" transform="rotate(64 110 57)"/></g><g opacity="0.8600000000000001"><ellipse cx="145" cy="57" rx="51" ry="42" transform="rotate(72 110 57)"/></g><g opacity="0.93"><ellipse cx="152" cy="57" rx="51" ry="42" transform="rotate(80 110 57)"/></g></svg></header>
+<div class="columns"><section><div class="bar"><h2>Experiment</h2><button class="link" id="reset" type="button">Reset</button></div>
+<form id="form"><div id="fields"></div><button id="run" type="submit">Compare responses</button><p class="note">Use public or de-identified data. Download results before leaving.</p></form>
+</section><section id="panel"><div class="bar"><h2>Prediction shift</h2><span class="tag" id="tag">Ready</span></div><div id="res" aria-live="polite"></div></section></div>
+</div></main></body></html>
